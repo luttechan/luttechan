@@ -1,11 +1,55 @@
 <a href="https://luttechan.github.io/"><img src="./masthead.jpg" width="100%" alt="Lutté / Jinyeong Oh"></a>
 
-I study Japanese at Busan University of Foreign Studies.
+<p align="center">
+  <a href="https://luttechan.github.io/">Website</a> &nbsp; / &nbsp;
+  <a href="https://luttechan.github.io/note.html">Notes</a> &nbsp; / &nbsp;
+  <a href="https://luttechan.github.io/contact.html">Contact</a>
+</p>
 
-I wrote [Lexift](https://github.com/luttechan/Lexift) so I could type Japanese words phonetically in Hangul. It works for Chinese and Russian too.
+## Software Projects
 
-My main project these days is [Calix](https://luttechan.github.io/calix/), a planner for Canvas courses on [Windows](https://github.com/luttechan/Calix) and [iOS](https://github.com/luttechan/CalixiOS).
+<p>
+  <a href="https://github.com/luttechan/Calix"><img align="left" src="./icons/aurora.svg" alt="" width="44" height="44"><strong>Calix Aurora</strong></a> &nbsp; <code>Windows</code><br>
+  Canvas course planner and study log
+</p>
 
-I also maintain [AnkiVoice Core](https://github.com/luttechan/ANV-Core) and two Anki add-ons, [Deck Guard](https://github.com/luttechan/Anki-Add-on-Deck-Guard) and [Field Filter](https://github.com/luttechan/Anki-Addon-Field-Filter).
+<p>
+  <a href="https://github.com/luttechan/CalixiOS"><img align="left" src="./icons/vesper.webp" alt="" width="44" height="44"><strong>Calix Vesper</strong></a> &nbsp; <code>iOS</code><br>
+  Class schedules and sync with Aurora
+</p>
 
-<samp><a href="https://luttechan.github.io/">Website</a> / <a href="https://luttechan.github.io/contact.html">Contact</a></samp>
+<p>
+  <a href="https://github.com/luttechan/Lexift"><img align="left" src="./icons/lexift.svg" alt="" width="44" height="44"><strong>Lexift</strong></a> &nbsp; <code>Windows</code><br>
+  Japanese, Chinese and Russian input via Hangul
+</p>
+
+<p>
+  <a href="https://github.com/luttechan/ANV-Core"><img align="left" src="./icons/ankivoice.svg" alt="" width="44" height="44"><strong>AnkiVoice Core</strong></a> &nbsp; <code>CLI</code><br>
+  Anki deck conversion and vocabulary quizzes
+</p>
+
+<p>
+  <a href="https://github.com/luttechan/Anki-Add-on-Deck-Guard"><img align="left" src="./icons/deck-guard.svg" alt="" width="44" height="44"><strong>Deck Guard</strong></a> &nbsp; <code>Anki add-on</code><br>
+  Rule-based checks for misplaced cards
+</p>
+
+<p>
+  <a href="https://github.com/luttechan/Anki-Addon-Field-Filter"><img align="left" src="./icons/field-filter.svg" alt="" width="44" height="44"><strong>Field Filter</strong></a> &nbsp; <code>Anki add-on</code><br>
+  Field-specific search within a deck
+</p>
+
+<p>
+  <a href="https://github.com/luttechan/Crypto-Tool"><img align="left" src="./icons/crypto-tool.svg" alt="" width="44" height="44"><strong>Crypto Tool</strong></a> &nbsp; <code>CLI</code><br>
+  Batch file encryption and decryption
+</p>
+
+## Technical Skills
+
+**Languages** &nbsp; `Python` `Rust` `TypeScript` `Swift`
+
+**Frameworks** &nbsp; `React` `Tauri` `SwiftUI` `Qt`
+
+## Education
+
+**Busan University of Foreign Studies**<br>
+Japanese Studies
