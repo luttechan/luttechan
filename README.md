@@ -1,4 +1,4 @@
-<a href="https://luttechan.github.io/"><img src="./masthead.jpg" width="100%" alt="Lutté / Jinyeong Oh"></a>
+<a href="https://luttechan.github.io/"><img src="./profile.png" width="100%" alt="Lutté / Jinyeong Oh"></a>
 
 <p align="center">
   <a href="https://luttechan.github.io/">Website</a> &nbsp; / &nbsp;
