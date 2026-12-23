@@ -14,7 +14,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/luttechan/CalixiOS"><img align="left" src="./icons/vesper.webp" alt="" width="44" height="44"><strong>Calix Vesper</strong></a> &nbsp; <code>iOS</code><br>
+  <a href="https://github.com/luttechan/Calix-Vesper"><img align="left" src="./icons/vesper.webp" alt="" width="44" height="44"><strong>Calix Vesper</strong></a> &nbsp; <code>iOS</code><br>
   Class schedules and sync with Aurora
 </p>
 
